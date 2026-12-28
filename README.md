@@ -1,0 +1,1 @@
+# Chess6x10-beta-v.2.4
